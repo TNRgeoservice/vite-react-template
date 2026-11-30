@@ -5,6 +5,14 @@
 // เพิ่มบทความใหม่ = สร้างไฟล์ component + เพิ่ม 1 entry ใน array นี้
 // ════════════════════════════════════════
 import type { ComponentType } from 'react';
+import { HouseOnParentsLand, meta as parentsLandMeta, FAQ as parentsLandFaq } from './house-on-parents-land';
+import { CutTreesOnTitledLand, meta as cutTreesMeta, FAQ as cutTreesFaq } from './cut-trees-on-titled-land';
+import { DigPondOnOwnLand, meta as digPondMeta, FAQ as digPondFaq } from './dig-pond-on-own-land';
+import { BuildHouseFullPlotOpenSpace, meta as openSpaceMeta, FAQ as openSpaceFaq } from './build-house-full-plot-open-space';
+import { RiceFieldLeaseTerm, meta as riceLeaseMeta, FAQ as riceLeaseFaq } from './rice-field-lease-term';
+import { GroundwaterWellPermit, meta as groundwaterMeta, FAQ as groundwaterFaq } from './groundwater-well-permit';
+import { RiverfrontPierPermit, meta as riverPierMeta, FAQ as riverPierFaq } from './riverfront-pier-permit';
+import { RoofRainwaterNeighbor, meta as roofRainMeta, FAQ as roofRainFaq } from './roof-rainwater-neighbor';
 import { LandAreaShortfallAfterSurvey, meta as areaShortfallMeta, FAQ as areaShortfallFaq } from './land-area-shortfall-after-survey';
 import { NeighborLandFillingFlooding, meta as fillingFloodMeta, FAQ as fillingFloodFaq } from './neighbor-land-filling-flooding';
 import { LandSaleScamCheck, meta as scamCheckMeta, FAQ as scamCheckFaq } from './land-sale-scam-check';
@@ -77,6 +85,14 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+  { meta: parentsLandMeta, Body: HouseOnParentsLand, faq: parentsLandFaq },
+  { meta: cutTreesMeta, Body: CutTreesOnTitledLand, faq: cutTreesFaq },
+  { meta: digPondMeta, Body: DigPondOnOwnLand, faq: digPondFaq },
+  { meta: openSpaceMeta, Body: BuildHouseFullPlotOpenSpace, faq: openSpaceFaq },
+  { meta: riceLeaseMeta, Body: RiceFieldLeaseTerm, faq: riceLeaseFaq },
+  { meta: groundwaterMeta, Body: GroundwaterWellPermit, faq: groundwaterFaq },
+  { meta: riverPierMeta, Body: RiverfrontPierPermit, faq: riverPierFaq },
+  { meta: roofRainMeta, Body: RoofRainwaterNeighbor, faq: roofRainFaq },
   { meta: areaShortfallMeta, Body: LandAreaShortfallAfterSurvey, faq: areaShortfallFaq },
   { meta: fillingFloodMeta, Body: NeighborLandFillingFlooding, faq: fillingFloodFaq },
   { meta: scamCheckMeta, Body: LandSaleScamCheck, faq: scamCheckFaq },
