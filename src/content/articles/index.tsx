@@ -5,6 +5,15 @@
 // เพิ่มบทความใหม่ = สร้างไฟล์ component + เพิ่ม 1 entry ใน array นี้
 // ════════════════════════════════════════
 import type { ComponentType } from 'react';
+import { Pbt5LandBuySell, meta as pbt5Meta, FAQ as pbt5Faq } from './pbt5-land-buy-sell';
+import { FilledLandWaitBeforeBuilding, meta as fillWaitMeta, FAQ as fillWaitFaq } from './filled-land-wait-before-building';
+import { HouseOrientationLeastHeat, meta as orientationMeta, FAQ as orientationFaq } from './house-orientation-least-heat';
+import { WaterLevelHoseMeasureLand, meta as waterLevelMeta, FAQ as waterLevelFaq } from './water-level-hose-measure-land';
+import { FillSoilTypesLateriteTopsoilSand, meta as fillSoilMeta, FAQ as fillSoilFaq } from './fill-soil-types-laterite-topsoil-sand';
+import { TreeDistanceFromHouse, meta as treeDistMeta, FAQ as treeDistFaq } from './tree-distance-from-house';
+import { ElectricityToVacantLand, meta as electricityMeta, FAQ as electricityFaq } from './electricity-to-vacant-land';
+import { AiFakeLandListingPhotos, meta as aiFakePhotoMeta, FAQ as aiFakePhotoFaq } from './ai-fake-land-listing-photos';
+import { AiDrawHouseOnYourLand, meta as aiDrawHouseMeta, FAQ as aiDrawHouseFaq } from './ai-draw-house-on-your-land';
 import { HouseOnParentsLand, meta as parentsLandMeta, FAQ as parentsLandFaq } from './house-on-parents-land';
 import { CutTreesOnTitledLand, meta as cutTreesMeta, FAQ as cutTreesFaq } from './cut-trees-on-titled-land';
 import { DigPondOnOwnLand, meta as digPondMeta, FAQ as digPondFaq } from './dig-pond-on-own-land';
@@ -85,6 +94,15 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+  { meta: pbt5Meta, Body: Pbt5LandBuySell, faq: pbt5Faq },
+  { meta: fillWaitMeta, Body: FilledLandWaitBeforeBuilding, faq: fillWaitFaq },
+  { meta: orientationMeta, Body: HouseOrientationLeastHeat, faq: orientationFaq },
+  { meta: waterLevelMeta, Body: WaterLevelHoseMeasureLand, faq: waterLevelFaq },
+  { meta: fillSoilMeta, Body: FillSoilTypesLateriteTopsoilSand, faq: fillSoilFaq },
+  { meta: treeDistMeta, Body: TreeDistanceFromHouse, faq: treeDistFaq },
+  { meta: electricityMeta, Body: ElectricityToVacantLand, faq: electricityFaq },
+  { meta: aiFakePhotoMeta, Body: AiFakeLandListingPhotos, faq: aiFakePhotoFaq },
+  { meta: aiDrawHouseMeta, Body: AiDrawHouseOnYourLand, faq: aiDrawHouseFaq },
   { meta: parentsLandMeta, Body: HouseOnParentsLand, faq: parentsLandFaq },
   { meta: cutTreesMeta, Body: CutTreesOnTitledLand, faq: cutTreesFaq },
   { meta: digPondMeta, Body: DigPondOnOwnLand, faq: digPondFaq },
