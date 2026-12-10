@@ -5,6 +5,15 @@
 // เพิ่มบทความใหม่ = สร้างไฟล์ component + เพิ่ม 1 entry ใน array นี้
 // ════════════════════════════════════════
 import type { ComponentType } from 'react';
+import { HouseExtension5SqmNoPermit, meta as extension5sqmMeta, FAQ as extension5sqmFaq } from './house-extension-5sqm-no-permit';
+import { SolarRooftopPermit, meta as solarRoofMeta, FAQ as solarRoofFaq } from './solar-rooftop-permit';
+import { FenceHeightLimit, meta as fenceHeightMeta, FAQ as fenceHeightFaq } from './fence-height-limit';
+import { TownhouseRowHouseMinimumWidth, meta as rowHouseWidthMeta, FAQ as rowHouseWidthFaq } from './townhouse-row-house-minimum-width';
+import { ParkingSpaceSize, meta as parkingSizeMeta, FAQ as parkingSizeFaq } from './parking-space-size';
+import { BedroomMinimumSizeCeilingHeight, meta as bedroomSizeMeta, FAQ as bedroomSizeFaq } from './bedroom-minimum-size-ceiling-height';
+import { HighRiseBuilding23m, meta as highRiseMeta, FAQ as highRiseFaq } from './high-rise-building-23m';
+import { WaterSupplyToVacantLand, meta as waterSupplyMeta, FAQ as waterSupplyFaq } from './water-supply-to-vacant-land';
+import { BuyLandInstallmentFromOwner, meta as installmentBuyMeta, FAQ as installmentBuyFaq } from './buy-land-installment-from-owner';
 import { Pbt5LandBuySell, meta as pbt5Meta, FAQ as pbt5Faq } from './pbt5-land-buy-sell';
 import { FilledLandWaitBeforeBuilding, meta as fillWaitMeta, FAQ as fillWaitFaq } from './filled-land-wait-before-building';
 import { HouseOrientationLeastHeat, meta as orientationMeta, FAQ as orientationFaq } from './house-orientation-least-heat';
@@ -94,6 +103,15 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+  { meta: extension5sqmMeta, Body: HouseExtension5SqmNoPermit, faq: extension5sqmFaq },
+  { meta: solarRoofMeta, Body: SolarRooftopPermit, faq: solarRoofFaq },
+  { meta: fenceHeightMeta, Body: FenceHeightLimit, faq: fenceHeightFaq },
+  { meta: rowHouseWidthMeta, Body: TownhouseRowHouseMinimumWidth, faq: rowHouseWidthFaq },
+  { meta: parkingSizeMeta, Body: ParkingSpaceSize, faq: parkingSizeFaq },
+  { meta: bedroomSizeMeta, Body: BedroomMinimumSizeCeilingHeight, faq: bedroomSizeFaq },
+  { meta: highRiseMeta, Body: HighRiseBuilding23m, faq: highRiseFaq },
+  { meta: waterSupplyMeta, Body: WaterSupplyToVacantLand, faq: waterSupplyFaq },
+  { meta: installmentBuyMeta, Body: BuyLandInstallmentFromOwner, faq: installmentBuyFaq },
   { meta: pbt5Meta, Body: Pbt5LandBuySell, faq: pbt5Faq },
   { meta: fillWaitMeta, Body: FilledLandWaitBeforeBuilding, faq: fillWaitFaq },
   { meta: orientationMeta, Body: HouseOrientationLeastHeat, faq: orientationFaq },
