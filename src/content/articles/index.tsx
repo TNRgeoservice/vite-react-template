@@ -5,6 +5,11 @@
 // เพิ่มบทความใหม่ = สร้างไฟล์ component + เพิ่ม 1 entry ใน array นี้
 // ════════════════════════════════════════
 import type { ComponentType } from 'react';
+import { SellMaritalLandSpouseConsent, meta as maritalSaleMeta, FAQ as maritalSaleFaq } from './sell-marital-land-spouse-consent';
+import { CoOwnedLandSellShare, meta as coOwnedMeta, FAQ as coOwnedFaq } from './co-owned-land-sell-share';
+import { TransferLandToChildFee, meta as childFeeMeta, FAQ as childFeeFaq } from './transfer-land-to-child-fee';
+import { HomeLandTaxExemption50Million, meta as homeTaxMeta, FAQ as homeTaxFaq } from './home-land-tax-exemption-50-million';
+import { ForeignerBuyLandThailand, meta as foreignerLandMeta, FAQ as foreignerLandFaq } from './foreigner-buy-land-thailand';
 import { HouseExtension5SqmNoPermit, meta as extension5sqmMeta, FAQ as extension5sqmFaq } from './house-extension-5sqm-no-permit';
 import { SolarRooftopPermit, meta as solarRoofMeta, FAQ as solarRoofFaq } from './solar-rooftop-permit';
 import { FenceHeightLimit, meta as fenceHeightMeta, FAQ as fenceHeightFaq } from './fence-height-limit';
@@ -103,6 +108,11 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+  { meta: maritalSaleMeta, Body: SellMaritalLandSpouseConsent, faq: maritalSaleFaq },
+  { meta: coOwnedMeta, Body: CoOwnedLandSellShare, faq: coOwnedFaq },
+  { meta: childFeeMeta, Body: TransferLandToChildFee, faq: childFeeFaq },
+  { meta: homeTaxMeta, Body: HomeLandTaxExemption50Million, faq: homeTaxFaq },
+  { meta: foreignerLandMeta, Body: ForeignerBuyLandThailand, faq: foreignerLandFaq },
   { meta: extension5sqmMeta, Body: HouseExtension5SqmNoPermit, faq: extension5sqmFaq },
   { meta: solarRoofMeta, Body: SolarRooftopPermit, faq: solarRoofFaq },
   { meta: fenceHeightMeta, Body: FenceHeightLimit, faq: fenceHeightFaq },
